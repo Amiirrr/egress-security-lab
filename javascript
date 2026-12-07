@@ -1,1 +1,1 @@
-<script>alert${var1})</script>
+the cow makes ${moo}
