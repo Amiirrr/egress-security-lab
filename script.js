@@ -1,0 +1,1 @@
+<script>alert(${moo})</script>
