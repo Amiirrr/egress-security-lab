@@ -1,1 +1,1 @@
-<script>alert(1)</script>
+<script>alert${var1})</script>
