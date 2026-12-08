@@ -1,1 +1,1 @@
-<img src=x onerror=alert(1)> <script>alert(${moo})</script>
+{{ 6|add:7 }}
